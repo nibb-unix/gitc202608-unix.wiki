@@ -9,11 +9,11 @@
 [UNIX基礎(予習用)](https://github.com/nibb-unix/gitc202602-unix/blob/main/documents/2026_unix_pre.pdf)
 
 1. 上のテキストに目を通す
-    * course00@bias5-login ~]$ や course00 などの記載は、使用する環境などにより大きく異なります。
+    * [zzz@ccfep ~]$ や course00 などの記載は、使用する環境などにより大きく異なります。
 2. UNIXの階層型ディレクトリの構造を理解する（テキスト p6-7 を参照）
 3. UNIXのコマンド入力画面で、以下のコマンドを順に実行してみましょう　（テキスト p8-9 を参照）
     * Macをお使いの場合は「ターミナル」(アプリケーション -> ユーティリティ) を起動して使います
-    * Windowsをお使いの場合は [Windows11 UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202602-unix/blob/main/documents/WSL_win11.pdf) を参考のこと
+    * Windowsをお使いの場合は [Windows11 UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202608-unix/blob/main/documents/WSL_win11.pdf) を参考のこと
       * $ は入力待ちプロンプトです。その後ろを入力して、リターンで実行します 
       * 返ってくる結果から、それぞれ何か行われているか考えてみてください
 
@@ -39,7 +39,7 @@ $ pwd
 
 コースではR初心者向けの講義を行います。Rについての前提知識は不要ですが、以下の手順を実行した上で参加して下さい。その際、必要に応じて予習用テキストを参照して下さい。
 
-[R入門（予習用）](https://github.com/nibb-unix/gitc202602-unix/blob/main/documents/R_intro.pdf)
+[R入門（予習用）](https://github.com/nibb-unix/gitc202608-unix/blob/main/documents/R_intro.pdf)
 
 （まだの方は）あなたのマシンにRをインストールして下さい。
 + [http://www.r-project.org/](http://www.r-project.org/)にアクセスして、左のメニューからCRANを選び、日本のミラーサイトのどれかを選択してから、指示に従って自分のマシン向けのRをダウンロードしてインストールします。
