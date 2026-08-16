@@ -113,7 +113,16 @@
          legend('topleft', legend=c('female','male'), pch=1, col=c(1,2))
          ```
 
-3. a) tissueでの色付け: 
+3. 
+    1.主成分分析の実行。a) - c) を順に実行すると、以下の通りになる。
+
+        gene_exp <- cancer[,5:10]
+        gene_exp.prcomp <- prcomp(gene_exp)
+        biplot(gene_exp.prcomp)
+
+    2.散布図への色づけ
+
+   a) tissueでの色付け: 
 
         plot(gene_exp.prcomp$x[,c(1,2)],col=cancer$tissue)
 
@@ -123,8 +132,6 @@
 
    第１主成分はtissue (tumorかnormalか）、第２主成分はgender（maleかfemaleか）を反映している。
 
-4. gender によってデータを分割すると、stage による違いが観察されなくなった。これは、もともと観察されたstage III でのgene1 の発現量の減少は、stage III の患者がgene1の発現が低い女性に偏っているためであることを示唆している。このことは
-```subset(cancer, stage=="stage III")``` によって確認できる。
 
 
 ##### （関数の作成）
