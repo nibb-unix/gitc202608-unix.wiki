@@ -25,25 +25,25 @@
 
 ---
 
-## 講義資料 8/17(月)頃公開予定
+## 講義資料 8/17(月)公開
 カラー版PDF (正常に表示されない場合はダウンロードしてご覧ください)
 
 ### 8/20分
 * [演習環境への移動] (聴講生の方は1日目開始前までに必ず目を通してください)
-* [GITC概要]
-* [UNIX基本コマンド]
-* [R入門]
-* [統計学入門]
+* [GITC概要](https://github.com/nibb-unix/gitc202608-unix/blob/main/textbook/0_intro.pdf)
+* [UNIX基本コマンド](https://github.com/nibb-unix/gitc202608-unix/blob/main/textbook/1_unix.pdf)
+* [R入門](https://github.com/nibb-unix/gitc202608-unix/blob/main/textbook/2_R.pdf)
+* [統計学入門](https://github.com/nibb-unix/gitc202608-unix/blob/main/textbook/3_statistics.pdf)
 
 ### 8/21分
-* [バイオインフォマティクス データフォーマット]
+* [バイオインフォマティクス データフォーマット](https://github.com/nibb-unix/gitc202608-unix/blob/main/textbook/4_format.pdf)
   * [[補足|suppl]] 公的データベースからのRNA-Seqデータのダウンロード
 * バイオインフォマティクス 基本ツール
-  * 前半 [バイオインフォマティクス 基本ツール]
-  * 後半 [バイオインフォマティクス 基本ツール ホモロジー検索]
-* [エディタとスクリプト]
-* [UNIXによるテキストファイル処理]
-
+  * 前半 [バイオインフォマティクス 基本ツール](https://github.com/nibb-unix/gitc202608-unix/blob/main/textbook/5_1_%E5%9F%BA%E6%9C%AC%E3%83%84%E3%83%BC%E3%83%AB.pdf)
+  * 後半 [バイオインフォマティクス 基本ツール ホモロジー検索](https://github.com/nibb-unix/gitc202608-unix/blob/main/textbook/5.2_BLAST.pdf)
+* [エディタとスクリプト](https://github.com/nibb-unix/gitc202608-unix/blob/main/textbook/6_editor.pdf)
+* [UNIXによるテキストファイル処理](https://github.com/nibb-unix/gitc202608-unix/blob/main/textbook/7_text.pdf)
+* [UNIX基本コマンド 補足(仮想環境編)](https://github.com/nibb-unix/gitc202608-unix/blob/main/textbook/8_extra.pdf)
 
 ### 講義資料補足
 * [macOSにおけるhomebrewの使い方](https://github.com/nibb-unix/gitc202608-unix/blob/main/documents/brew.pdf)
@@ -60,8 +60,8 @@
 ## 演習問題
 * [[Exercise|exercise]]
 
-## サンプルデータ 8/17公開予定
-* [サンプルデータ]()
+## サンプルデータ 8/17公開
+* [サンプルデータ](https://www.nibb.ac.jp/gitc/dataset/gitc202608.html)
 
 ## よくある質問
 * [[FAQ|faq]]
