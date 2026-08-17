@@ -1,7 +1,7 @@
 ## 講義前日まで
 * [[聴講環境の構築|support]] 
 * [[宿題|homework]] 
-* [[サンプルデータ (8/17公開予定)|]]
+* [[サンプルデータ (8/17公開)|https://www.nibb.ac.jp/gitc/dataset/gitc202608.html]]
 
 ## 講義について
 * [[日程|Program]]
