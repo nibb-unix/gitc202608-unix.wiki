@@ -15,24 +15,15 @@
 インストール結果やエラーなどは、Rのコマンド画面に出る
 
 #### プランB：CRANパッケージ　コマンドで一括インストール
+まず、リポジトリを選択する。
+```
+> chooseCRANmirror()
+```
+何を選んでもよいが、おすすめは一番上の「0-Cloud[https]」。
 
+その後、
 ```
 > install.packages(c("coop", "gplots"), dependencies = TRUE)
 
 ```
-
-#### もし下記のようなエラーが出た場合
-
-
-```
- 警告:   リポジトリー https://cran.ism.ac.jp/bin/macosx/contrib/4.2 に対する索引にアクセスできません :
-   URL 'https://cran.ism.ac.jp/bin/macosx/contrib/4.2/PACKAGES' を開けません 
-```
-
-リポジトリ cran.ism.ac.jp が死んでいる。Rのターミナルでリポジトリを変更する
-
-```
-> chooseCRANmirror()
-```
-
-何を選んでもよいが、おすすめは一番上の「0-Cloud[https]」
+と実行し、`coop`、`gplots`が依存しているパッケージも含めてインストールする。
