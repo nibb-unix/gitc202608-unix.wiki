@@ -14,6 +14,7 @@
   - 'sato_et_al_2010_plos_pathog_SBQed.tsv'を線型モデルで解析し、野生型-変異体間で遺伝子発現量に差があったと判定した遺伝子セットのデータ。数値は二進対数の発現量比（log2(変異体）-log2(野生型))
 - `sato_et_al_2010_plos_pathog_exp-ratio_small.tsv`: 
   - 練習用に'sato_et_al_2010_plos_pathog_exp-ratio_small.tsv'の一部を抽出したデータ(61遺伝子x8遺伝子型）
+[3_statistics.zip](https://github.com/user-attachments/files/31256439/3_statistics.zip)
 
 
 ## 演習問題
