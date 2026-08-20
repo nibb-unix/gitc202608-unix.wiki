@@ -34,7 +34,7 @@ colnames(g1_data) <- gsub(
 )
 ```
 
-## スライド24
+## スライド11
 1. 反復データの散布図を描画する
 2. 個々のデータの分布を確認する
 3. 分布をもとに相関係数を求める
@@ -68,15 +68,16 @@ abline(v=mean(col0_2), lty=2)
 cor(x=col0_1, y=col0_2)
 cor(col0_1, col0_2, method="spearman")
 ```
+---
 
-
-## スライド 25-29の内容
+## スライド 30-33の内容
 ```R
 col0_rps2_data <- g1_data[,c(1,7,9,15,17,23)]
 cor_table <- cor(col0_rps2_data)
 dis_table <- as.dist(1-cor_table)
 plot(hclust(dis_table))
 ```
+---
 
 ## 多変量解析
 データセット`sato_et_al_2010_plos_pathog_exp-ratio_small.tsv`(61遺伝子x8遺伝子型）をRで読み込んで、`image`関数、`heatmap`関数で可視化し、`image`関数と`heatmap`関数の違いを確認する。
@@ -90,7 +91,7 @@ small_data <- read.delim(
   header=TRUE, row.name=1
 )
 
-str(small_data)       # 読み込んだデータの構造を確認する
+str(small_data)       # 読み込んだデータの構造を確認する: `str`: 内山「R入門」
 ```
 `image` 関数で読み込んだ数値行列をカラーコードとして可視化する。
 ```R
@@ -233,6 +234,7 @@ generate.null.t.test <- function(N, n){
 }
 
 nullPvalues <- sapply(1:1000, function(x) generate.null.t.test(200,3))
+str(nullPvalues) # `nullPvalues`に1000個の値が入っているか確認
 ```
 
 * 問1-1. `nullPvalues`のヒストグラムを描き、この帰無仮説のもとのp値の分布を求めなさい。
@@ -249,7 +251,7 @@ library(coop)
 
 ## function
 
-# コサイン係数を検定したい遺伝子を行番号で指定し、それ以外の遺伝子の発現データについてサンプル（列）順番を無作為化（ランダム化）し
+# コサイン係数を検定したい遺伝子を行番号で指定し（下記コードでは1番目）、それ以外の遺伝子の発現データについてサンプル（列）順番を無作為化（ランダム化）し
 # 指定遺伝子との係数を計算する。無作為化により、得られたコサイン係数は生物学的な関係が崩れた発現データからのコサイン係数となる。
 
 compute.null.cosine.gene <- function(dat, row){
@@ -273,7 +275,7 @@ dat <- read.delim(
   header=TRUE, row.names=1
 )
 
-nullCosineMatrixForGene  <- sapply(1:1000, function(x) compute.null.cosine.gene(1))
+nullCosineMatrixForGene  <- sapply(1:1000, function(x) compute.null.cosine.gene(dat, 1))
 obs                      <- tcosine(dat)[1,-1]
 
 RhoThreshold  <- round(quantile(nullCosineMatrixForGene, 0.975), 3)
@@ -287,7 +289,7 @@ histData   <- hist(
   xlab=expression(paste("Observed correlations (", italic(R), ")"))
 )
 abline(v=RhoThreshold, col="magenta")
-labelX <- RhoThreshold
+labelX      <- RhoThreshold
 labelString <- as.character(RhoThreshold)
 text(x=RhoThreshold+0.05, y=max(histData$count), 
      label=expression(paste(italic("R")[p=0.05])),
