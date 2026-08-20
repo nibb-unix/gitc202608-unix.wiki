@@ -61,8 +61,10 @@
 ## 演習問題
 * [[Exercise|exercise]]
 
-## サンプルデータ 8/17公開
+## サンプルデータ
 * [サンプルデータ](https://www.nibb.ac.jp/gitc/dataset/gitc202608.html)
+  * 3_statisticsのデータが想定していない拡張子になっていたものを修正し、ZIPをアップロードし直しました。
+  * 8/20 18:00までにサンプルデータをダウンロードされた方は3_statisticsをこちらのデータに差し替えてください[3_statistics.zip](https://github.com/user-attachments/files/31256439/3_statistics.zip)
 
 ## よくある質問
 * [[FAQ|faq]]
