@@ -35,6 +35,7 @@
 * [R入門](https://github.com/nibb-unix/gitc202608-unix/blob/main/textbook/2_R.pdf)
 * [統計学入門](https://github.com/nibb-unix/gitc202608-unix/blob/main/textbook/3_statistics.pdf)
   * (8/19 17:15 追記)聴講生の方は講義開始前までに[こちら](https://github.com/nibb-unix/gitc202608-unix/wiki/R_Package_Install)をご確認いただき、Rのパッケージインストールをお願いします。
+  * (8/20 18:00 追記) 8/20 18:00までにサンプルデータをダウンロードされた方は3_statisticsをこちらのデータに差し替えてください[3_statistics.zip](https://github.com/user-attachments/files/31256439/3_statistics.zip)
 ### 8/21分
 * [バイオインフォマティクス データフォーマット](https://github.com/nibb-unix/gitc202608-unix/blob/main/textbook/4_format.pdf)
   * [[補足|suppl]] 公的データベースからのRNA-Seqデータのダウンロード
