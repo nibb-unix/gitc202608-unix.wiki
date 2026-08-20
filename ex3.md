@@ -79,7 +79,7 @@ plot(hclust(dis_table))
 ```
 ---
 
-## 多変量解析
+## 多変量解析・クラスタリング
 データセット`sato_et_al_2010_plos_pathog_exp-ratio_small.tsv`(61遺伝子x8遺伝子型）をRで読み込んで、`image`関数、`heatmap`関数で可視化し、`image`関数と`heatmap`関数の違いを確認する。
 
 ```R
@@ -101,7 +101,7 @@ image(t(small_data))
 ```R
 heatmap(as.matrix(small_data)) 
 ```
-
+---
 ### 階層クラスタリング
 
 (発展）新たな距離尺度としてコサイン係数を使用し、自分で距離行列を作成して階層クラスタリング、ヒートマップ描画を行う。データセットは`sato_et_al_2010_plos_pathog_exp-ratio_small.tsv`(61遺伝子x8遺伝子型）を使う。
