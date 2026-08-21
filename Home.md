@@ -74,8 +74,8 @@
 * [[Errata|errata]]
 
 ## アンケート
-* [受講生(現地参加)の方]()
-* [聴講生(Zoom参加)の方]()
+* [受講生(現地参加)の方](https://forms.gle/GJZtAfHdsfcYT86F6)
+* [聴講生(Zoom参加)の方](https://forms.gle/LjqK7PuTtFPmzhWY8)
 
 ---
 
