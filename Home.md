@@ -42,6 +42,7 @@
 * バイオインフォマティクス 基本ツール
   * 前半 [バイオインフォマティクス 基本ツール](https://github.com/nibb-unix/gitc202608-unix/blob/main/textbook/5_1_%E5%9F%BA%E6%9C%AC%E3%83%84%E3%83%BC%E3%83%AB.pdf)
   * 後半 [バイオインフォマティクス 基本ツール ホモロジー検索](https://github.com/nibb-unix/gitc202608-unix/blob/main/textbook/5_2_BLAST.pdf)
+    * [Errata](https://github.com/nibb-unix/gitc202608-unix/wiki/errata)があります。ご確認ください。
 * [エディタとスクリプト](https://github.com/nibb-unix/gitc202608-unix/blob/main/textbook/6_editor.pdf)
 * [UNIXによるテキストファイル処理](https://github.com/nibb-unix/gitc202608-unix/blob/main/textbook/7_text.pdf)
 * [UNIX基本コマンド 補足(仮想環境編)](https://github.com/nibb-unix/gitc202608-unix/blob/main/textbook/8_extra.pdf)
