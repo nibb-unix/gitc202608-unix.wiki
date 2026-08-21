@@ -18,5 +18,5 @@
 #### [[Wikiトップ|https://github.com/nibb-unix/gitc202608-unix/wiki/]]
 
 ## アンケート
-* 受講生の方
-* 聴講生の方
+* [受講生の方](https://forms.gle/qGHnQHR1UHBCtr7Z7)
+* [聴講生の方](https://forms.gle/mRaY8qqfBtiocSiV7)
